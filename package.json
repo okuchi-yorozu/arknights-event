@@ -20,7 +20,7 @@
     "firebase": "^11.3.0",
     "firebase-admin": "^13.7.0",
     "framer-motion": "^12.6.5",
-    "next": "^15.5.12",
+    "next": "^15.5.29",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -32,5 +32,14 @@
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.23"
+    },
+    "@firebase/firestore": {
+      "@grpc/grpc-js": "^1.14.5"
+    },
+    "uuid": "^11.1.1"
   }
 }
